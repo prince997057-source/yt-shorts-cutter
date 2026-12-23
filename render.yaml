@@ -1,0 +1,9 @@
+# Render.com blueprint — is repo ko Render se connect karte hi site live ho jayegi
+services:
+  - type: web
+    name: yt-shorts-cutter
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /api/health

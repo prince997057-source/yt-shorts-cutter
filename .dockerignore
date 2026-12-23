@@ -1,0 +1,7 @@
+jobs/
+__pycache__/
+*.pyc
+.git/
+.venv/
+testdata/
+*.zip
